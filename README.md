@@ -1,19 +1,19 @@
 # Hey, I’m Dipesh 👋
 
-I’m a software engineer from Nepal, based in Norway. Lately I’ve been spending my spare time on **AI safety and research engineering**, mostly digging into how we evaluate models and where those evals go wrong.
+I’m a software engineer from Nepal, now based in Norway. I’m interested in **AI safety and research engineering**. Lately I’ve been looking at how small bugs in evaluation tools can change what we think a model is capable of.
 
-I learn best by tinkering, so I built [AI Safety Casebook](https://dipespandey.github.io/ai-safety-casebook/). You can reproduce results from papers, compare local models and run Python experiments in your browser.
+I learn best by trying things out, so I built [AI Safety Casebook](https://dipespandey.github.io/ai-safety-casebook/). You can compare local models, run Python experiments and reproduce results from papers, all in your browser.
 
-One to try → [Four AI judges vote. Two pick A and two give unreadable answers. Who wins?](https://dipespandey.github.io/ai-safety-casebook/#case/3)
+[Try the missing votes experiment](https://dipespandey.github.io/ai-safety-casebook/#case/3) → Two judges vote for A. The other two give unreadable answers. Should A win?
 
-## A few fixes I’ve contributed
+## A few open source contributions
 
-- [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/1019) · Two checks on ten transcripts gave 20 rows, then 40, then 60. Replaying the same scan now gives 20 each time.
-- [FastEmbed](https://github.com/anush008/fastembed-rs/pull/362) · If you send in two texts and get one embedding back, the Rust library now flags the mismatch.
-- [Minari](https://github.com/Farama-Foundation/Minari/pull/371) · Fixed a bug where reloading an offline RL dataset could turn `[7, 1, 2]` into `[1, 2, 7]` by changing the field order.
+- [Inspect Scout](https://github.com/meridianlabs-ai/inspect_scout/pull/1019) · Fixed a bug that made the same checks run multiple times when you replayed a scan.
+- [FastEmbed](https://github.com/anush008/fastembed-rs/pull/362) · Added a check to make sure the model returns one embedding per input text.
+- [Minari](https://github.com/Farama-Foundation/Minari/pull/371) · Fixed a bug that could silently reorder an agent’s inputs when you reloaded a reinforcement learning dataset.
 
-## Other things I work on
+## Other projects
 
-I’m building [Remote Impact](https://remoteimpact.org/), a job board for remote work in AI safety, climate and global health. I’ve been working on [how we match jobs](https://github.com/dipespandey/remoteimpact). If you’re looking to manage a team, a senior developer role can be a pretty bad match.
+I’m building [Remote Impact](https://remoteimpact.org/) to help people find remote jobs in AI safety, climate and global health. [View the code](https://github.com/dipespandey/remoteimpact)
 
-I also helped the team at [Radio Nova](https://radionova.no/), Oslo’s student radio station, [edit their homepage in Wagtail](https://github.com/radionovanorge/radionova-project/pull/14).
+I also helped [Radio Nova](https://radionova.no/), Oslo’s student radio station, build [their website](https://github.com/radionovanorge/radionova-project) with Django and Wagtail.
